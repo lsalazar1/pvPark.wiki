@@ -15,7 +15,7 @@ Ms. Fontenett shows interest in Technical Project Management.
 ***
 
 ## Liam Salazar
-[<img src="https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg" align="right">](https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg)
+[<img src="https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg" align="right" width="200">](https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg)
 Liam has been a student at PVAMU since August 2016. Originally a Computer Engineering student from the Lone Star College System, he accidentally walked into the Computer Science office where Mrs. Darla Effinger and Mr. Jeff Hampton tried convincing him to switch majors. After watching YouTube tutorials the summer before his first year, he grew fond of programming and actively searches for ways to improve.
 
 Mr. Salazar spent two summers with IBM. In 2018, he worked with the Guardium Automation Team in Littleton, Massachusetts to develop an automated integration test for their product. In the following year, he transferred to the IBM Cloud Division where he created a full-stack web application for IBM Cloud Application Management (ICAM) test engineers. He will be back to work for ICAM as a CI/CD Software Developer.
