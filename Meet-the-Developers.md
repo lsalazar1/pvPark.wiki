@@ -7,7 +7,7 @@ Mr. Azie’s interests include development, iOS development, video game developm
 
 
 ## Mariah Fontenett
-[<img src="https://i.ibb.co/gvJFGjh/20171021-151612.jpg" align="right">](https://i.ibb.co/gvJFGjh/20171021-151612.jpg)
+[<img src="https://i.ibb.co/gvJFGjh/20171021-151612.jpg" align="right" width="200">](https://i.ibb.co/gvJFGjh/20171021-151612.jpg)
 Ms. Fontenett has been a student of PV since July 2015. She was a Mechanical Engineer while attending the University of Texas at Dallas the year prior to enrolling in PVAMU College of Engineering Institution (CEI^2) Summer Program. While she attended UTD she was taking an introduction course to Computer Science for Mechanical Engineering and fell in love with after that first class.
 
 Ms. Fontenett shows interest in Technical Project Management.
