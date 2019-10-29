@@ -6,6 +6,7 @@ Mr. Azie’s interests include development, iOS development, video game developm
 ***
 
 
+
 ## Mariah Fontenett
 [<img src="https://i.ibb.co/gvJFGjh/20171021-151612.jpg" align="right" width="150">](https://i.ibb.co/gvJFGjh/20171021-151612.jpg)
 Ms. Fontenett has been a student of PV since July 2015. She was a Mechanical Engineer while attending the University of Texas at Dallas the year prior to enrolling in PVAMU College of Engineering Institution (CEI^2) Summer Program. While she attended UTD she was taking an introduction course to Computer Science for Mechanical Engineering and fell in love with after that first class.
@@ -13,6 +14,7 @@ Ms. Fontenett has been a student of PV since July 2015. She was a Mechanical Eng
 Ms. Fontenett shows interest in Technical Project Management.
 
 ***
+
 
 ## Liam Salazar
 [<img src="https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg" align="right" width="150">](https://i.ibb.co/kXr8LW6/00100s-PORTRAIT-00100-BURST20190504203306858-COVER.jpg)
@@ -22,6 +24,7 @@ Mr. Salazar spent two summers with IBM. In 2018, he worked with the Guardium Aut
 
 ***
 
+
 ## Rene Ouoba
 [<img src="https://i.ibb.co/j8QKq3F/00100l-PORTRAIT-00100-BURST20191029143334501-COVER.jpg" align="right" width="150">](https://i.ibb.co/j8QKq3F/00100l-PORTRAIT-00100-BURST20191029143334501-COVER.jpg)
 Rene has been a PVAMU student for two years. After transferring from Houston Community College, he has been working towards getting a Computer Science bachelor. Fascinated by computer devices since high school, curiosity over their versatility and how they work led him to the coding world. The coding languages used include C++, Python, and a little bit of Java. 
@@ -29,6 +32,7 @@ Rene has been a PVAMU student for two years. After transferring from Houston Com
 Rene’s fields of interest are Machine learning, Parallel Computing, as well as mobile applications, and video games.
 
 ***
+
 
 ## Muhammad Bilal Ghazi
 [<img src="https://i.ibb.co/2MV6P0J/IMG-20190703-162351.jpg" align="right" width="150">](https://i.ibb.co/2MV6P0J/IMG-20190703-162351.jpg)
