@@ -14,7 +14,24 @@ Ms. Fontenett shows interest in Technical Project Management.
 ***
 
 ## Liam Salazar
+Liam has been a student at PVAMU since August 2016. Originally a Computer Engineering student from the Lone Star College System, he accidentally walked into the Computer Science office where Mrs. Darla Effinger and Mr. Jeff Hampton tried convincing him to switch majors. After watching YouTube tutorials the summer before his first year, he grew fond of programming and actively searches for ways to improve.
+
+Mr. Salazar spent two summers with IBM. In 2018, he worked with the Guardium Automation Team in Littleton, Massachusetts to develop an automated integration test for their product. In the following year, he transferred to the IBM Cloud Division where he created a full-stack web application for IBM Cloud Application Management (ICAM) test engineers. He will be back to work for ICAM as a CI/CD Software Developer.
+
+***
 
 ## Rene Ouoba
+Rene has been a PVAMU student for two years. After transferring from Houston Community College, he has been working towards getting a Computer Science bachelor. Fascinated by computer devices since high school, curiosity over their versatility and how they work led him to the coding world. The coding languages used include C++, Python, and a little bit of Java. 
+
+Rene’s fields of interest are Machine learning, Parallel Computing, as well as mobile applications, and video games.
+
+***
 
 ## Muhammad Bilal Ghazi
+Muhammad has been a student of PVAMU since Fall 2015. He transferred from HCC after being introduced to the CS Program by a family friend. Prior to that, he attended UH’s Bauer College of Business as an Accounting major but found out that Accounting was not something he wanted to build a career on. Interacting with CS faculty at PVAMU encouraged him to make the inverse jump that many students nowadays make, from Business to STEM. Safe to say, the switch has paid off, with internships with HP, HPE, and ConocoPhillips. Muhammad is currently attending his second internship with HP as an automation intern.
+
+Muhammad’s professional interests are in RPA, MS Flow, and low code development. He recently attained the Mendix Rapid Developer Certification through an internship with eXp Realty, which in turn was an opportunity presented to him from an old mentor from his ConocoPhillips internship (networking really does pay off!)
+
+His personal interests are table tennis, cricket, reading (geopolitics, warfare, sci-fi), Packers Football & Rockets Basketball.
+
+***
