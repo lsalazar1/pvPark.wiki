@@ -23,6 +23,7 @@ Mr. Salazar spent two summers with IBM. In 2018, he worked with the Guardium Aut
 ***
 
 ## Rene Ouoba
+[<img src="https://i.ibb.co/gvJFGjh/20171021-151612.jpg" align="right" width="150">](https://i.ibb.co/gvJFGjh/20171021-151612.jpg)
 Rene has been a PVAMU student for two years. After transferring from Houston Community College, he has been working towards getting a Computer Science bachelor. Fascinated by computer devices since high school, curiosity over their versatility and how they work led him to the coding world. The coding languages used include C++, Python, and a little bit of Java. 
 
 Rene’s fields of interest are Machine learning, Parallel Computing, as well as mobile applications, and video games.
